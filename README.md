@@ -28,30 +28,39 @@
   </a>
 </p>
 
-## Links
+## About
 
-- GitHub — <https://github.com/shubhamos-ai>
-- Instagram — <https://instagram.com/shubham.dns> (11.9k followers)
+I'm **Shubham Chawhan (SHUBHAMOS)** — a Python/JavaScript developer from India who likes building practical AI, computer-vision, and web products that people can actually use.
+
+- 🔭 **Currently building:** Scriptor (AI writing workspace) and real-time CV/ML experiments
+- 🌱 **Learning/open to:** Google Summer of Code 2027, open-source collaboration, backend + ML systems
+- 🛠️ **Core stack:** Python, JavaScript/TypeScript, React, FastAPI, OpenCV, MediaPipe, Git/GitHub Actions
+- 💬 **Ask me about:** Python automation, Discord bots, computer vision demos, and shipping small products fast
+- 📫 **Reach me:** [shubhamos.devilkings@gmail.com](mailto:shubhamos.devilkings@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shubhamos/) · [Portfolio](https://shubhamos.com)
+
+## Featured Projects
+
+| Project | What it does | Tech | Live |
+| --- | --- | --- | --- |
+| [encryption.gg](https://github.com/shubhamos-ai/encryption.gg) | Secure encryption service for text/images with temporary storage and auto-delete after download/expiry. | HTML/JS | [encryption.shubhamos.com](https://encryption.shubhamos.com/) |
+| [visuially-impared-helper](https://github.com/shubhamos-ai/visuially-impared-helper) | Real-time computer-vision assistant that detects objects/risks and gives context-aware voice guidance. | Python | — |
+| [smart-music-suggestor](https://github.com/shubhamos-ai/smart-music-suggestor) | Real-time AI-powered music search, suggestions, and playback with YouTube integration. | JavaScript | — |
+| [revora-health](https://github.com/shubhamos-ai/revora-health) | Health-focused web app project. | JavaScript | [Demo](https://revora-health-dun.vercel.app) |
+| [Brahmi-Inscription-Decoder](https://github.com/shubhamos-ai/Brahmi-Inscription-Decoder) | Python project exploring decoding/analysis of ancient Brahmi inscriptions. | Python | — |
+| [Scriptora](https://github.com/shubhamos-ai/Scriptora) | AI-assisted writing workspace (work in progress). | Python | WIP |
+
+## Live Apps / Links
+
 - Portfolio — <https://shubhamos.com>
-- AirDraw (drawing app) — <https://draw.shubhamos.com>
+- AirDraw — <https://draw.shubhamos.com>
 - MediaPipe Games — <https://game.shubhamos.com>
 - Encryption.gg — <https://encryption.shubhamos.com>
 - GitHelp — <https://githelp.shubhamos.com>
 - Cinevault — <https://cinevault.shubhamos.com>
 - Img Utils — <https://img-utils.shubhamos.com>
 - Can My PC Run It? — <https://can-my-pc-run-it.shubhamos.com>
-- Email — <mailto:shubhamos.devilkings@gmail.com>
-- Discord — **@shubhamos** (find me by username on Discord)
-- Discord server — <http://discord.shubhamos.com/>
-
-## Projects
-
-| Project | About | Tech |
-| --- | --- | --- |
-| [encryption.gg](https://github.com/shubhamos-ai/encryption.gg) | Secure encryption service: encrypt images/text, temporary encrypted storage, request queue tracking, auto-delete after download or expiry for privacy. | HTML/JS, Render |
-| [Brahmi-Inscription-Decoder](https://github.com/shubhamos-ai/Brahmi-Inscription-Decoder) | Python project — ancient Brahmi inscription decoding (see repo for details). | Python |
-| [smart-music-suggestor](https://github.com/shubhamos-ai/smart-music-suggestor) | SHUBHAMOS Auto Suggestor — real-time AI-powered music search, suggestions and playback with YouTube integration. | JavaScript |
-| [Scriptora](https://github.com/shubhamos-ai/Scriptora) | Writing tool web app — scriptora.shubhamos.com | Python |
+- Instagram — <https://instagram.com/shubham.dns>
+- Discord — **@shubhamos** · <http://discord.shubhamos.com/>
 
 ---
 
